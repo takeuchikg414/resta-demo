@@ -299,9 +299,12 @@ nav a[aria-current="page"]:not(.btn)::after{transform:scaleX(1)}
 .biz{padding:110px 0;scroll-margin-top:60px}
 .biz.gray{background:var(--surface)}
 .biz .cta-row{margin-top:30px}
+.products{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin-top:22px}
+.products li{display:inline-flex;align-items:center;gap:8px;padding:8px 18px;border-radius:999px;background:#fff;border:2px solid var(--black);font-weight:700;font-size:14px}
+.products li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red)}
 
 /* 募集職種 */
-.positions{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.positions{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,360px));justify-content:center;gap:28px}
 .pos{position:relative;background:#fff;border:1px solid var(--line);border-radius:24px;padding:40px 30px 34px;overflow:hidden;transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .2s ease}
 .pos:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(0,0,0,.1);transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .5s ease .15s}
 .pos .en{font-family:var(--mono);font-size:12px;letter-spacing:.2em;color:var(--gold-text)}
