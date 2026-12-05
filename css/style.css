@@ -240,6 +240,19 @@ footer{border-top:4px solid var(--gold);padding:56px 0 36px;background:#fff}
   *{transition:none!important}
 }
 
+/* 見出し裏の大きな英字が画面外にはみ出してページ幅を広げないように */
+html{overflow-x:hidden}
+section,.band,.page-hero{overflow-x:clip}
+
+/* オープニング：中央ぞろえとスマホでの2行表示 */
+.opening p{text-align:center;padding:0 24px;line-height:1.5}
+.opening p .ph{display:inline-block;white-space:nowrap}
+.opening p .ph > span:last-child{margin-right:-.08em}
+@media (max-width:600px){
+  .opening p{font-size:clamp(26px,8.4vw,34px)}
+  .opening p .ph{display:block}
+}
+
 /* =========================================================
    下層ページ用
    ========================================================= */

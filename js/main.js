@@ -17,7 +17,7 @@
 
   // opening：1文字ずつ濃くなる（参考サイトの冒頭演出）
   var txt='ハグレモノから、ツワモノへ。', ot=document.getElementById('openingText');
-  if(ot) ot.innerHTML=Array.from(txt).map(function(c,i){return '<span class="'+(i>=8?'r':'')+'" style="--i:'+i+'">'+c+'</span>'}).join('');
+  if(ot) ot.innerHTML=[txt.slice(0,8),txt.slice(8)].map(function(ph,k){return '<span class="ph">'+Array.from(ph).map(function(c,j){var i=k*8+j;return '<span class="'+(k?'r':'')+'" style="--i:'+i+'">'+c+'</span>'}).join('')+'</span>'}).join('');
   setTimeout(function(){ root.classList.add('ready'); }, op ? 1700 : 60);
   if(op) setTimeout(function(){ op.remove(); }, 2200);
 
